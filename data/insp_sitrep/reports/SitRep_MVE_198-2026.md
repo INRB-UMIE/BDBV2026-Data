@@ -4,7 +4,7 @@ Copy this file for each sitrep (e.g. `SitRep_MVE_015-2026.md`) and record any no
 
 | Field | Value |
 | --- | --- |
-| **Sitrep number** | 200 |
+| **Sitrep number** | 201 |
 | **Digitiser** | Patrick |
 | **Report date** | 28th October, 2026 |
 | **Digitising date** | 29th October, 2026 |
