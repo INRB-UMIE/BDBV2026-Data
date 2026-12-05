@@ -1,6 +1,6 @@
 # QA report: osrm
 
-_Checked: 2026-12-05T23:09:23+00:00_
+_Checked: 2026-12-05T23:30:27+00:00_
 
 **Status counts:** {'pass': 1, 'warn': 2}
 

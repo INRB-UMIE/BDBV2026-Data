@@ -20,7 +20,7 @@ This work is led by the Institut National de Recherche Biomédicale (INRB) Kinsh
 ### Statement on continuing work and analyses before publication
 Please note that the epidemiological data presented here is based on work in progress and should be considered preliminary. Our analyses are ongoing, and a publication communicating our findings is in preparation. Contextual data are publicly accessible; please refer to the original license when re-using these data. If you intend to use the epidemiological data prior to our publication, or have other enquiries, please contact [Prof. Placide Mbala-Kingebeni](mailto:placide.mbala@inrb.cd) (INRB, DRC), [Prof. Dav Ebengo](mailto:dav.ebengo@umie-inrb.org) (INRB, DRC), and [Pierre Akilimali](mailto:pierre.akilimali@insp.cd) (INSP).
 
-Last successful build: **5 December 2026, 23:09:32 (UTC)** — `build/` on `main` at commit [`ea07d78`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/ea07d787943261f740ca74f43d1783a0d293c03f) (data snapshot [`ea07d787`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/ea07d787), see `build/manifest.json`).
+Last successful build: **5 December 2026, 23:30:38 (UTC)** — `build/` on `main` at commit [`f9436ee`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/f9436ee3960adf34abc2fba6f56c62f0ff6b976b) (data snapshot [`f9436ee3`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/f9436ee3), see `build/manifest.json`).
 
 # Data sources
 ### Geospatial
@@ -60,7 +60,7 @@ The current build is committed on `main` and refreshed automatically by CI on ev
 ### What's New
 
 <!-- whats-new:start -->
-run11
+Add sitRep 204
 <!-- whats-new:end -->
 
 ### Build contents
@@ -79,6 +79,7 @@ Full tables live in [`data/README.md`](data/README.md#current-build-outputs). Ma
 <!-- past-releases:start -->
 | Tag | Date | Summary | Download |
 |-----|------|---------|----------|
+| [`build-2026-12-05-f9436ee3`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-f9436ee3) | 2026-12-05 | Add sitRep 204 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-f9436ee3) |
 | [`build-2026-12-05-ea07d787`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-ea07d787) | 2026-12-05 | run11 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-ea07d787) |
 | [`build-2026-12-04-451401e5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-04-451401e5) | 2026-12-04 | Add sitRep 202 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-04-451401e5) |
 | [`build-2026-12-03-b5f4b1b7`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-03-b5f4b1b7) | 2026-12-03 | Add sitRep 201 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-03-b5f4b1b7) |
