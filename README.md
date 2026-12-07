@@ -20,7 +20,7 @@ This work is led by the Institut National de Recherche Biomédicale (INRB) Kinsh
 ### Statement on continuing work and analyses before publication
 Please note that the epidemiological data presented here is based on work in progress and should be considered preliminary. Our analyses are ongoing, and a publication communicating our findings is in preparation. Contextual data are publicly accessible; please refer to the original license when re-using these data. If you intend to use the epidemiological data prior to our publication, or have other enquiries, please contact [Prof. Placide Mbala-Kingebeni](mailto:placide.mbala@inrb.cd) (INRB, DRC), [Prof. Dav Ebengo](mailto:dav.ebengo@umie-inrb.org) (INRB, DRC), and [Pierre Akilimali](mailto:pierre.akilimali@insp.cd) (INSP).
 
-Last successful build: **7 December 2026, 10:59:48 (UTC)** — `build/` on `main` at commit [`2789854`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/278985472c46ea88b97e71865bf56aa4017b95c1) (data snapshot [`27898547`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/27898547), see `build/manifest.json`).
+Last successful build: **7 December 2026, 12:26:10 (UTC)** — `build/` on `main` at commit [`e6eef92`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/e6eef92505054e63c182849f9db2f39bf3b28130) (data snapshot [`e6eef925`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/e6eef925), see `build/manifest.json`).
 
 # Data sources
 ### Geospatial
@@ -60,7 +60,7 @@ The current build is committed on `main` and refreshed automatically by CI on ev
 ### What's New
 
 <!-- whats-new:start -->
-sitRep 205 correct error
+adding aliases for some health areas
 <!-- whats-new:end -->
 
 ### Build contents
@@ -79,6 +79,7 @@ Full tables live in [`data/README.md`](data/README.md#current-build-outputs). Ma
 <!-- past-releases:start -->
 | Tag | Date | Summary | Download |
 |-----|------|---------|----------|
+| [`build-2026-12-07-e6eef925`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-e6eef925) | 2026-12-07 | adding aliases for some health areas | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-e6eef925) |
 | [`build-2026-12-07-27898547`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-27898547) | 2026-12-07 | sitRep 205 correct error | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-27898547) |
 | [`build-2026-12-05-f9436ee3`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-f9436ee3) | 2026-12-05 | Add sitRep 204 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-f9436ee3) |
 | [`build-2026-12-05-ea07d787`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-ea07d787) | 2026-12-05 | run11 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-05-ea07d787) |
