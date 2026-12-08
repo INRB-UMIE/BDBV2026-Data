@@ -20,7 +20,7 @@ This work is led by the Institut National de Recherche Biomédicale (INRB) Kinsh
 ### Statement on continuing work and analyses before publication
 Please note that the epidemiological data presented here is based on work in progress and should be considered preliminary. Our analyses are ongoing, and a publication communicating our findings is in preparation. Contextual data are publicly accessible; please refer to the original license when re-using these data. If you intend to use the epidemiological data prior to our publication, or have other enquiries, please contact [Prof. Placide Mbala-Kingebeni](mailto:placide.mbala@inrb.cd) (INRB, DRC), [Prof. Dav Ebengo](mailto:dav.ebengo@umie-inrb.org) (INRB, DRC), and [Pierre Akilimali](mailto:pierre.akilimali@insp.cd) (INSP).
 
-Last successful build: **8 December 2026, 14:45:52 (UTC)** — `build/` on `main` at commit [`b6db74d`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/b6db74d241121de5a29b6da38f16db49df8e0fc9) (data snapshot [`b6db74d2`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/b6db74d2), see `build/manifest.json`).
+Last successful build: **8 December 2026, 18:07:28 (UTC)** — `build/` on `main` at commit [`553070d`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/553070d5f90c591e871a1f144f67d1a08671f28a) (data snapshot [`553070d5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/553070d5), see `build/manifest.json`).
 
 # Data sources
 ### Geospatial
@@ -60,7 +60,7 @@ The current build is committed on `main` and refreshed automatically by CI on ev
 ### What's New
 
 <!-- whats-new:start -->
-Add health area shapefile
+Merge branch 'main' of https://github.com/INRB-UMIE/BDBV2026-Data
 <!-- whats-new:end -->
 
 ### Build contents
@@ -79,6 +79,7 @@ Full tables live in [`data/README.md`](data/README.md#current-build-outputs). Ma
 <!-- past-releases:start -->
 | Tag | Date | Summary | Download |
 |-----|------|---------|----------|
+| [`build-2026-12-08-553070d5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-553070d5) | 2026-12-08 | Merge branch 'main' of https://github.com/INRB-UMIE/BDBV2026-Data | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-553070d5) |
 | [`build-2026-12-08-b6db74d2`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-b6db74d2) | 2026-12-08 | Add health area shapefile | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-b6db74d2) |
 | [`build-2026-12-07-e6eef925`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-e6eef925) | 2026-12-07 | adding aliases for some health areas | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-e6eef925) |
 | [`build-2026-12-07-27898547`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-27898547) | 2026-12-07 | sitRep 205 correct error | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-07-27898547) |
