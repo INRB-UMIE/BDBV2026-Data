@@ -10,3 +10,16 @@ data/*/raw/**/*.parquet filter=lfs diff=lfs merge=lfs -text
 data/*/raw/**/*.gpkg filter=lfs diff=lfs merge=lfs -text
 data/*/raw/**/*.tif filter=lfs diff=lfs merge=lfs -text
 data/*/raw/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.cpg filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.shp filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.shx filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.dbf filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.prj filter=lfs diff=lfs merge=lfs -text
+data/*/raw/**/*.shp.xml filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.cpg filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.shp filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.shx filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.dbf filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.prj filter=lfs diff=lfs merge=lfs -text
+data/shapefiles/**/**/*.shp.xml filter=lfs diff=lfs merge=lfs -text
