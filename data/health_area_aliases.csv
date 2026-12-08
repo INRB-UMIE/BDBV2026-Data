@@ -1,8 +1,37 @@
-observed_name,canonical_nom,source_dataset,notes
-Ngbongabe,Ngbongade,DHIS2 linelist,Spelling variant; Aketi health zone (Bas-Uele)
-Ntongo Etani,Ntongo Etan,DHIS2 linelist,Spelling variant; Bondo health zone (Bas-Uele)
-Mawagarre,Mawa Gare,DHIS2 linelist,Spelling variant; Poko health zone (Bas-Uele)
-Nyapu,Niapu,DHIS2 linelist,Spelling variant; Poko health zone (Bas-Uele)
-Etakamokongo,Etakamukongo,DHIS2 linelist,Spelling variant; Pawa health zone (Haut-Uele)
-Mama Kayenga,Maman Kayenga,DHIS2 linelist,Spelling variant; Wamba health zone (Haut-Uele)
-Akonjkani,Ankojkani,DHIS2 linelist,Spelling variant; Mahagi health zone (Ituri)
+observed_name,canonical_nom,source_dataset,notes,province,health_zone,confirmed,canonical_zone
+Ngbongabe,Ngbongade,DHIS2 linelist,Spelling variant; Aketi health zone (Bas-Uele),Bas-Uele,Aketi,,
+Ntongo Etani,Ntongo Etan,DHIS2 linelist,Spelling variant; Bondo health zone (Bas-Uele),Bas-Uele,Bondo,,
+Mawagarre,Mawa Gare,DHIS2 linelist,Spelling variant; Poko health zone (Bas-Uele),Bas-Uele,Poko,,
+Nyapu,Niapu,DHIS2 linelist,Spelling variant; Poko health zone (Bas-Uele),Bas-Uele,Poko,,
+Etakamokongo,Etakamukongo,DHIS2 linelist,Spelling variant; Pawa health zone (Haut-Uele),Haut-Uele,Pawa,,
+Mama Kayenga,Maman Kayenga,DHIS2 linelist,Spelling variant; Wamba health zone (Haut-Uele),Haut-Uele,Wamba,,
+Ngenengene,Ngene Ngene,DHIS2 linelist,"PROPOSED, check then set confirmed to yes. Spelling differs; 1 sampled alerts in the 2026-12-03 linelist",Tshopo,Lubunga,,
+CTE CME,Hoho,lab_location_map,Treatment centre in Hoho area; lab LabCME in lab_location_map.csv (v9),Ituri,Rwampara,,
+CTE HGR RWAMPARA,Rwampara,lab_location_map,Treatment centre in Rwampara area; lab LBCTERWAMP in lab_location_map.csv (v9),Ituri,Rwampara,,
+CTE KOMANDA,Komanda,lab_location_map,Treatment centre in Komanda area; lab LBKOM in lab_location_map.csv (v9),Ituri,Komanda,,
+CTE NIZI,Nizi,lab_location_map,Treatment centre in Nizi area; lab LBNIZ in lab_location_map.csv (v9),Ituri,Nizi,,
+CTE NIANIA,Niania,lab_location_map,Treatment centre in Niania area; lab LBNIA in lab_location_map.csv (v9),Ituri,Nia Nia,,
+CTE ARU,Bakhita,lab_location_map,Treatment centre in Bakhita area; lab LBARU in lab_location_map.csv (v9),Ituri,Aru,,
+CTE MABALAKO,Mangina,lab_location_map,Treatment centre in Mangina area; lab INRBMN in lab_location_map.csv (v9),Nord-Kivu,Mabalako,,
+CTE GOMA,Mapendo,lab_location_map,Treatment centre in Mapendo area; lab INRBGM in lab_location_map.csv (v9),Nord-Kivu,Goma,,
+CTE HGR BENI,Kanzulinzuli,lab_location_map,Treatment centre in Kanzulinzuli area; lab INRBANTB in lab_location_map.csv (v9),Nord-Kivu,Beni,,
+CTE HGR NYAKUNDE,Nyankunde,lab_location_map,Treatment centre in Nyankunde area; lab LBNYA in lab_location_map.csv (v9),Ituri,Nyankunde,,
+CTE LITA,Bahwere,lab_area_overrides,Treatment centre in Bahwere area; area chosen for lab LBLIT; checked in v9,Ituri,Lita,,
+CTE HGR MONGWALU,NDCM,lab_area_overrides,Treatment centre in NDCM area; area chosen for lab Lab_MGL; checked in v9,Ituri,Mongbwalu,,
+CTE KESENYI,Kasenyi Centre,lab_area_overrides,Treatment centre in Kasenyi Centre area; area chosen for lab LBCHOM; checked in v9,Ituri,Tchomia,,
+CTE ELIKYA,Hoho,lab_location_map,"Cross-zone rule: reported under Bunia, same place as lab LabCME (Hoho area, Rwampara zone); area confirmed by user",Ituri,Bunia,,Rwampara
+Sukisa 2,Lengabo,church location (point in v9 polygon),"Sukisa 2 is not an area in GRID3 v9 or v8. Located by the CBCA church in Sukisa 2 (https://cd.geoview.info/eglise_cbca_sukisa_2,10221663662n?googsrc=ai-uk), at 1°31'39""N 30°13'54""E: a point-in-polygon check against the GRID3 v9 health areas puts it in Lengabo, Rwampara, about 0.4 km from the Hoho boundary. One point only: villages of Sukisa 2 near the Lengabo/Hoho border may belong to Hoho.",Ituri,Rwampara,,
+Irango,Bingo,GRID3 v9 settlement names,Not a health area in v9. A settlement (Village) named Irango is listed in the Bingo area of the Mabalako zone in GRID3 v9 settlement names,Nord-Kivu,Mabalako,,
+Ngadi,Boikene,GRID3 v9 settlement names,Not a health area in v9. A settlement (Village) named Ngadi is listed in the Boikene area of the Beni zone in GRID3 v9 settlement names,Nord-Kivu,Beni,,
+Etonga,Yakoko,GRID3 v9 settlement names,Not a health area in v9. A settlement (Bloc) named Etonga is listed in the Yakoko area of the Yaleko zone in GRID3 v9 settlement names,Tshopo,Yaleko,,
+Seminaire,Baye,GRID3 v9 settlement names,Not a health area in v9. A settlement (Village) named Seminaire is listed in the Baye area of the Bondo zone in GRID3 v9 settlement names,Bas-Uele,Bondo,,
+Kitovo,Rwahwa,GRID3 v9 settlement names,Not a health area in v9. A settlement (Village) named Kitovo is listed in the Rwahwa area of the Kalunguta zone in GRID3 v9 settlement names,Nord-Kivu,Kalunguta,,
+Bosau,Lileko,GRID3 v9 settlement names,Not a health area in v9. A settlement (Village) named Bosau is listed in the Lileko area of the Basali zone in GRID3 v9 settlement names,Tshopo,Basali,,
+Nia Nia,Niania,DHIS2 linelist,Spelling variant; Nia Nia health zone (Ituri),Ituri,Nia Nia,,
+Babongena,Babogena,DHIS2 linelist,Spelling variant; Wanierukula health zone (Tshopo),Tshopo,Wanierukula,,
+Bela,Bella,DHIS2 linelist,Spelling variant; Monga health zone (Bas-Uele),Bas-Uele,Monga,,
+Nyakeru,Nyakero,DHIS2 linelist,Spelling variant; Rwampara health zone (Ituri),Ituri,Rwampara,,
+Mawa Ngeito,Mawa Geito,DHIS2 linelist,Spelling variant; Poko health zone (Bas-Uele),Bas-Uele,Poko,,
+Mangindanginda,Manginanginda,DHIS2 linelist,Spelling variant; Aketi health zone (Bas-Uele),Bas-Uele,Aketi,,
+Avenyuma,Avenyume,DHIS2 linelist,Spelling variant; Gety health zone (Ituri),Ituri,Gety,,
+Ngangi III,Ngangi 3,DHIS2 linelist,Spelling variant; Nyiragongo health zone (Nord-Kivu),Nord-Kivu,Nyiragongo,,
