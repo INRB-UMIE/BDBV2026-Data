@@ -20,7 +20,7 @@ This work is led by the Institut National de Recherche Biomédicale (INRB) Kinsh
 ### Statement on continuing work and analyses before publication
 Please note that the epidemiological data presented here is based on work in progress and should be considered preliminary. Our analyses are ongoing, and a publication communicating our findings is in preparation. Contextual data are publicly accessible; please refer to the original license when re-using these data. If you intend to use the epidemiological data prior to our publication, or have other enquiries, please contact [Prof. Placide Mbala-Kingebeni](mailto:placide.mbala@inrb.cd) (INRB, DRC), [Prof. Dav Ebengo](mailto:dav.ebengo@umie-inrb.org) (INRB, DRC), and [Pierre Akilimali](mailto:pierre.akilimali@insp.cd) (INSP).
 
-Last successful build: **9 December 2026, 06:38:01 (UTC)** — `build/` on `main` at commit [`74de798`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/74de798b5be8ec365fec6619ceeff8379e947b66) (data snapshot [`74de798b`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/74de798b), see `build/manifest.json`).
+Last successful build: **9 December 2026, 10:02:00 (UTC)** — `build/` on `main` at commit [`d937fee`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/d937fee5c83faf1b6e9d8c091a19b882ac490a97) (data snapshot [`d937fee5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/d937fee5), see `build/manifest.json`).
 
 # Data sources
 ### Geospatial
@@ -60,7 +60,7 @@ The current build is committed on `main` and refreshed automatically by CI on ev
 ### What's New
 
 <!-- whats-new:start -->
-aadd sitRep 206
+Adding Police de Frontiere Alias
 <!-- whats-new:end -->
 
 ### Build contents
@@ -79,6 +79,7 @@ Full tables live in [`data/README.md`](data/README.md#current-build-outputs). Ma
 <!-- past-releases:start -->
 | Tag | Date | Summary | Download |
 |-----|------|---------|----------|
+| [`build-2026-12-09-d937fee5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-d937fee5) | 2026-12-09 | Adding Police de Frontiere Alias | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-d937fee5) |
 | [`build-2026-12-09-74de798b`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-74de798b) | 2026-12-09 | aadd sitRep 206 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-74de798b) |
 | [`build-2026-12-08-553070d5`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-553070d5) | 2026-12-08 | Merge branch 'main' of https://github.com/INRB-UMIE/BDBV2026-Data | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-553070d5) |
 | [`build-2026-12-08-b6db74d2`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-b6db74d2) | 2026-12-08 | Add health area shapefile | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-08-b6db74d2) |
