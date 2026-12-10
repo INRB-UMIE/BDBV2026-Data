@@ -1,6 +1,6 @@
 # QA report: flowminder
 
-_Checked: 2026-12-10T10:12:41+00:00_
+_Checked: 2026-12-10T21:11:29+00:00_
 
 **Status counts:** {'pass': 3, 'warn': 2}
 
