@@ -1,6 +1,6 @@
 # QA report: healthsites_io
 
-_Checked: 2026-12-09T10:41:44+00:00_
+_Checked: 2026-12-10T10:12:41+00:00_
 
 **Status counts:** {'pass': 3}
 
