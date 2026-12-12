@@ -20,7 +20,7 @@ This work is led by the Institut National de Recherche Biomédicale (INRB) Kinsh
 ### Statement on continuing work and analyses before publication
 Please note that the epidemiological data presented here is based on work in progress and should be considered preliminary. Our analyses are ongoing, and a publication communicating our findings is in preparation. Contextual data are publicly accessible; please refer to the original license when re-using these data. If you intend to use the epidemiological data prior to our publication, or have other enquiries, please contact [Prof. Placide Mbala-Kingebeni](mailto:placide.mbala@inrb.cd) (INRB, DRC), [Prof. Dav Ebengo](mailto:dav.ebengo@umie-inrb.org) (INRB, DRC), and [Pierre Akilimali](mailto:pierre.akilimali@insp.cd) (INSP).
 
-Last successful build: **10 December 2026, 21:11:40 (UTC)** — `build/` on `main` at commit [`0b4f74e`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/0b4f74e6d438bbb388f66d8622a8b9ac431c2dcb) (data snapshot [`0b4f74e6`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/0b4f74e6), see `build/manifest.json`).
+Last successful build: **12 December 2026, 16:01:03 (UTC)** — `build/` on `main` at commit [`38a2370`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/38a23708423a7366f92c3d46388fba1d98e40618) (data snapshot [`38a23708`](https://github.com/INRB-UMIE/Ebola_DRC_2026/commit/38a23708), see `build/manifest.json`).
 
 # Data sources
 ### Geospatial
@@ -53,14 +53,14 @@ For the latest BDBV genomic data, please visit [Pathoplexus](https://pathoplexus
 
 We are tracking pending data sources over on the [issues tab](https://github.com/kraemer-lab/Ebola_DRC_2026/issues). If you want to request a specific publicly available dataset, raise an issue (although raising an issue does not guarantee that we will incorporate a dataset).
 
-# Current build (2026-12-10)
+# Current build (2026-12-12)
 
 The current build is committed on `main` and refreshed automatically by CI on every merge that touches `data/**` — see [Release internals](#release-internals). Run `python -m tools.build_geojson` locally only if you're working on a branch with un-merged data changes.
 
 ### What's New
 
 <!-- whats-new:start -->
-add sitRep 209
+Add sitRep 210
 <!-- whats-new:end -->
 
 ### Build contents
@@ -79,6 +79,7 @@ Full tables live in [`data/README.md`](data/README.md#current-build-outputs). Ma
 <!-- past-releases:start -->
 | Tag | Date | Summary | Download |
 |-----|------|---------|----------|
+| [`build-2026-12-12-38a23708`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-12-38a23708) | 2026-12-12 | Add sitRep 210 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-12-38a23708) |
 | [`build-2026-12-10-0b4f74e6`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-10-0b4f74e6) | 2026-12-10 | add sitRep 209 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-10-0b4f74e6) |
 | [`build-2026-12-10-2e038ffa`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-10-2e038ffa) | 2026-12-10 | Add sitRrep 208 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-10-2e038ffa) |
 | [`build-2026-12-09-9d24cecd`](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-9d24cecd) | 2026-12-09 | add siRep 207 | [release](https://github.com/INRB-UMIE/Ebola_DRC_2026/releases/tag/build-2026-12-09-9d24cecd) |
