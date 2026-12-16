@@ -1,6 +1,6 @@
 # QA report: cross-border-movements
 
-_Checked: 2026-12-15T11:00:28+00:00_
+_Checked: 2026-12-16T09:37:09+00:00_
 
 **Status counts:** {'pass': 2}
 
