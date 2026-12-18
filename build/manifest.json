@@ -1,8 +1,8 @@
 {
   "shapefile": "data/shapefiles/DRC_Health_zones.shp",
   "n_features": 519,
-  "built_at": "2026-12-17T21:54:33+00:00",
-  "commit": "8dcaa101",
+  "built_at": "2026-12-18T17:34:03+00:00",
+  "commit": "45f15ba2",
   "datasets": [
     {
       "folder": "ACLED_conflict",
@@ -943,7 +943,7 @@
           "metric": "epidemiological_community_engagement_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 32,
+          "zones_with_values": 39,
           "long_csv": "build/long/public_health_response__epidemiological_community_engagement_en.csv"
         },
         {
@@ -953,7 +953,7 @@
           "metric": "epidemiological_community_engagement_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 32,
+          "zones_with_values": 39,
           "long_csv": "build/long/public_health_response__epidemiological_community_engagement_fr.csv"
         },
         {
@@ -983,7 +983,7 @@
           "metric": "epidemiological_infection_prevention_controle_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 31,
+          "zones_with_values": 37,
           "long_csv": "build/long/public_health_response__epidemiological_infection_prevention_controle_en.csv"
         },
         {
@@ -993,7 +993,7 @@
           "metric": "epidemiological_infection_prevention_controle_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 31,
+          "zones_with_values": 37,
           "long_csv": "build/long/public_health_response__epidemiological_infection_prevention_controle_fr.csv"
         },
         {
@@ -1003,7 +1003,7 @@
           "metric": "epidemiological_laboratory_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 19,
+          "zones_with_values": 26,
           "long_csv": "build/long/public_health_response__epidemiological_laboratory_en.csv"
         },
         {
@@ -1013,7 +1013,7 @@
           "metric": "epidemiological_laboratory_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 19,
+          "zones_with_values": 26,
           "long_csv": "build/long/public_health_response__epidemiological_laboratory_fr.csv"
         },
         {
@@ -1023,7 +1023,7 @@
           "metric": "epidemiological_logistics_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 33,
+          "zones_with_values": 37,
           "long_csv": "build/long/public_health_response__epidemiological_logistics_en.csv"
         },
         {
@@ -1033,7 +1033,7 @@
           "metric": "epidemiological_logistics_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 33,
+          "zones_with_values": 37,
           "long_csv": "build/long/public_health_response__epidemiological_logistics_fr.csv"
         },
         {
@@ -1043,7 +1043,7 @@
           "metric": "epidemiological_management_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 37,
+          "zones_with_values": 41,
           "long_csv": "build/long/public_health_response__epidemiological_management_en.csv"
         },
         {
@@ -1053,7 +1053,7 @@
           "metric": "epidemiological_management_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 37,
+          "zones_with_values": 41,
           "long_csv": "build/long/public_health_response__epidemiological_management_fr.csv"
         },
         {
@@ -1063,7 +1063,7 @@
           "metric": "epidemiological_monitoring_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 35,
+          "zones_with_values": 40,
           "long_csv": "build/long/public_health_response__epidemiological_monitoring_en.csv"
         },
         {
@@ -1073,7 +1073,7 @@
           "metric": "epidemiological_monitoring_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 35,
+          "zones_with_values": 40,
           "long_csv": "build/long/public_health_response__epidemiological_monitoring_fr.csv"
         },
         {
@@ -1083,7 +1083,7 @@
           "metric": "epidemiological_protection_sexual_exploitation_abuse_en",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 59,
+          "zones_with_values": 61,
           "long_csv": "build/long/public_health_response__epidemiological_protection_sexual_exploitation_abuse_en.csv"
         },
         {
@@ -1093,7 +1093,7 @@
           "metric": "epidemiological_protection_sexual_exploitation_abuse_fr",
           "resolution": "daily",
           "in_geojson": true,
-          "zones_with_values": 93,
+          "zones_with_values": 95,
           "long_csv": "build/long/public_health_response__epidemiological_protection_sexual_exploitation_abuse_fr.csv"
         },
         {
