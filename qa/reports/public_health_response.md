@@ -1,19 +1,19 @@
 # QA report: public_health_response
 
-_Checked: 2026-12-18T17:33:53+00:00_
+_Checked: 2026-12-21T09:02:19+00:00_
 
 **Status counts:** {'pass': 55}
 
 ## `metadata.yaml` (metadata) — **pass**
 
 ## `public_health_response__epidemiological_community_engagement_en__daily.csv` (vector) — **pass**
-- rows: 98
-- zones covered: 39 / 519
+- rows: 103
+- zones covered: 40 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_community_engagement_fr__daily.csv` (vector) — **pass**
-- rows: 98
-- zones covered: 39 / 519
+- rows: 103
+- zones covered: 40 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_coordination_en__daily.csv` (vector) — **pass**
@@ -27,172 +27,172 @@ _Checked: 2026-12-18T17:33:53+00:00_
 - resolution: daily
 
 ## `public_health_response__epidemiological_infection_prevention_controle_en__daily.csv` (vector) — **pass**
-- rows: 155
+- rows: 160
 - zones covered: 37 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_infection_prevention_controle_fr__daily.csv` (vector) — **pass**
-- rows: 149
+- rows: 154
 - zones covered: 37 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_laboratory_en__daily.csv` (vector) — **pass**
-- rows: 65
-- zones covered: 26 / 519
+- rows: 69
+- zones covered: 28 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_laboratory_fr__daily.csv` (vector) — **pass**
-- rows: 65
-- zones covered: 26 / 519
+- rows: 69
+- zones covered: 28 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_logistics_en__daily.csv` (vector) — **pass**
-- rows: 81
+- rows: 89
 - zones covered: 37 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_logistics_fr__daily.csv` (vector) — **pass**
-- rows: 78
+- rows: 86
 - zones covered: 37 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_management_en__daily.csv` (vector) — **pass**
-- rows: 137
-- zones covered: 41 / 519
+- rows: 140
+- zones covered: 43 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_management_fr__daily.csv` (vector) — **pass**
-- rows: 137
-- zones covered: 41 / 519
+- rows: 140
+- zones covered: 43 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_monitoring_en__daily.csv` (vector) — **pass**
-- rows: 212
-- zones covered: 40 / 519
+- rows: 233
+- zones covered: 43 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_monitoring_fr__daily.csv` (vector) — **pass**
-- rows: 211
-- zones covered: 40 / 519
+- rows: 232
+- zones covered: 43 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_protection_sexual_exploitation_abuse_en__daily.csv` (vector) — **pass**
-- rows: 50
+- rows: 54
 - zones covered: 25 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_protection_sexual_exploitation_abuse_fr__daily.csv` (vector) — **pass**
-- rows: 50
+- rows: 54
 - zones covered: 25 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_security_en__daily.csv` (vector) — **pass**
-- rows: 62
-- zones covered: 15 / 519
+- rows: 63
+- zones covered: 16 / 519
 - resolution: daily
 
 ## `public_health_response__epidemiological_security_fr__daily.csv` (vector) — **pass**
-- rows: 61
-- zones covered: 15 / 519
+- rows: 62
+- zones covered: 16 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_community_engagement_en__daily.csv` (vector) — **pass**
-- rows: 102
+- rows: 103
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_community_engagement_fr__daily.csv` (vector) — **pass**
-- rows: 102
+- rows: 103
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_coordination_en__daily.csv` (vector) — **pass**
-- rows: 119
+- rows: 120
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_coordination_fr__daily.csv` (vector) — **pass**
-- rows: 119
+- rows: 120
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_infection_prevention_controle_en__daily.csv` (vector) — **pass**
-- rows: 100
+- rows: 101
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_infection_prevention_controle_fr__daily.csv` (vector) — **pass**
-- rows: 100
+- rows: 101
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_laboratory_en__daily.csv` (vector) — **pass**
-- rows: 100
+- rows: 101
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_laboratory_fr__daily.csv` (vector) — **pass**
-- rows: 100
+- rows: 101
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_logistics_en__daily.csv` (vector) — **pass**
-- rows: 102
+- rows: 103
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_logistics_fr__daily.csv` (vector) — **pass**
-- rows: 102
+- rows: 103
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_management_en__daily.csv` (vector) — **pass**
-- rows: 103
+- rows: 104
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_management_fr__daily.csv` (vector) — **pass**
-- rows: 103
+- rows: 104
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_monitoring_en__daily.csv` (vector) — **pass**
-- rows: 109
+- rows: 110
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_monitoring_fr__daily.csv` (vector) — **pass**
-- rows: 100
+- rows: 101
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_protection_sexual_exploitation_abuse_en__daily.csv` (vector) — **pass**
-- rows: 99
+- rows: 100
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_protection_sexual_exploitation_abuse_fr__daily.csv` (vector) — **pass**
-- rows: 99
+- rows: 100
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_security_en__daily.csv` (vector) — **pass**
-- rows: 99
+- rows: 100
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__national_epidemiological_security_fr__daily.csv` (vector) — **pass**
-- rows: 99
+- rows: 100
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_community_engagement_en__daily.csv` (vector) — **pass**
-- rows: 90
+- rows: 95
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_community_engagement_fr__daily.csv` (vector) — **pass**
-- rows: 89
+- rows: 94
 - zones covered: 1 / 519
 - resolution: daily
 
@@ -207,71 +207,71 @@ _Checked: 2026-12-18T17:33:53+00:00_
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_infection_prevention_controle_en__daily.csv` (vector) — **pass**
-- rows: 87
+- rows: 92
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_infection_prevention_controle_fr__daily.csv` (vector) — **pass**
-- rows: 86
+- rows: 91
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_laboratory_en__daily.csv` (vector) — **pass**
-- rows: 94
+- rows: 100
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_laboratory_fr__daily.csv` (vector) — **pass**
-- rows: 93
+- rows: 99
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_logistics_en__daily.csv` (vector) — **pass**
-- rows: 41
+- rows: 43
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_logistics_fr__daily.csv` (vector) — **pass**
-- rows: 41
+- rows: 43
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_management_en__daily.csv` (vector) — **pass**
-- rows: 105
+- rows: 112
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_management_fr__daily.csv` (vector) — **pass**
-- rows: 102
-- zones covered: 1 / 519
-- resolution: daily
-
-## `public_health_response__provincial_epidemiological_monitoring_en__daily.csv` (vector) — **pass**
-- rows: 105
-- zones covered: 1 / 519
-- resolution: daily
-
-## `public_health_response__provincial_epidemiological_monitoring_fr__daily.csv` (vector) — **pass**
 - rows: 109
 - zones covered: 1 / 519
 - resolution: daily
 
+## `public_health_response__provincial_epidemiological_monitoring_en__daily.csv` (vector) — **pass**
+- rows: 112
+- zones covered: 1 / 519
+- resolution: daily
+
+## `public_health_response__provincial_epidemiological_monitoring_fr__daily.csv` (vector) — **pass**
+- rows: 116
+- zones covered: 1 / 519
+- resolution: daily
+
 ## `public_health_response__provincial_epidemiological_protection_sexual_exploitation_abuse_en__daily.csv` (vector) — **pass**
-- rows: 29
+- rows: 31
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_protection_sexual_exploitation_abuse_fr__daily.csv` (vector) — **pass**
-- rows: 28
+- rows: 30
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_security_en__daily.csv` (vector) — **pass**
-- rows: 14
+- rows: 15
 - zones covered: 1 / 519
 - resolution: daily
 
 ## `public_health_response__provincial_epidemiological_security_fr__daily.csv` (vector) — **pass**
-- rows: 14
+- rows: 15
 - zones covered: 1 / 519
 - resolution: daily
