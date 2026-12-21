@@ -251,6 +251,7 @@ Occasionally, health zone level data may be sent directly from INSP to INRB. Thi
 | `SitRep_MVE_215_2026.pdf` | 215    |   
 | `SitRep_MVE_216_2026.pdf` | 216    |   
 | `SitRep_MVE_217_2026.pdf` | 217    |   
+| `SitRep_MVE_218_2026.pdf` | 218    |   
 
 **Not in repo:** `SitRep_MVE_003-2026.pdf` (gap between 002 and 004).
 
