@@ -1,6 +1,6 @@
 # QA report: worldpop
 
-_Checked: 2026-12-21T09:02:19+00:00_
+_Checked: 2026-12-22T23:20:54+00:00_
 
 **Status counts:** {'pass': 3}
 
