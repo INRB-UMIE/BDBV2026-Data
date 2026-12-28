@@ -1,6 +1,6 @@
 # QA report: insp_sitrep
 
-_Checked: 2026-12-22T23:20:54+00:00_
+_Checked: 2026-12-28T06:39:30+00:00_
 
 **Status counts:** {'pass': 32}
 
@@ -12,12 +12,12 @@ _Checked: 2026-12-22T23:20:54+00:00_
 - resolution: daily
 
 ## `insp_sitrep__cumulative_confirmed_cases__daily.csv` (vector) — **pass**
-- rows: 9862
+- rows: 10138
 - zones covered: 71 / 519
 - resolution: daily
 
 ## `insp_sitrep__cumulative_confirmed_deaths__daily.csv` (vector) — **pass**
-- rows: 9802
+- rows: 10078
 - zones covered: 71 / 519
 - resolution: daily
 
@@ -57,17 +57,17 @@ _Checked: 2026-12-22T23:20:54+00:00_
 - resolution: daily
 
 ## `insp_sitrep__national_cumulative_confirmed_cases__daily.csv` (vector) — **pass**
-- rows: 191
+- rows: 195
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `insp_sitrep__national_cumulative_confirmed_deaths__daily.csv` (vector) — **pass**
-- rows: 191
+- rows: 195
 - zones covered: 0 / 519
 - resolution: daily
 
 ## `insp_sitrep__national_cumulative_recovered_cases__daily.csv` (vector) — **pass**
-- rows: 180
+- rows: 184
 - zones covered: 0 / 519
 - resolution: daily
 
@@ -82,7 +82,7 @@ _Checked: 2026-12-22T23:20:54+00:00_
 - resolution: daily
 
 ## `insp_sitrep__national_suspected_cases_in_isolation__daily.csv` (vector) — **pass**
-- rows: 176
+- rows: 180
 - zones covered: 0 / 519
 - resolution: daily
 
